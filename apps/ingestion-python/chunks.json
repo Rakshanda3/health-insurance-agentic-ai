@@ -1,0 +1,20 @@
+[
+  {
+    "chunk_id": "benefits_summary_gold-chunk-0",
+    "source_id": "benefits_summary_gold",
+    "doc_type": "policy",
+    "text": "# Gold Plan Benefits Summary\n\nMembers enrolled in PLAN-GOLD-001 have active commercial coverage when eligibility is current.\n\nSome advanced imaging services require prior authorization according to medical policy."
+  },
+  {
+    "chunk_id": "claim_denial_glossary-chunk-0",
+    "source_id": "claim_denial_glossary",
+    "doc_type": "policy",
+    "text": "# Claim Denial Glossary\n\nPA_MISSING: Claim denied because prior authorization was required but was not present on file.\n\nELIGIBILITY_INACTIVE: Claim denied because the member was inactive on the date of service."
+  },
+  {
+    "chunk_id": "prior_auth_radiology-chunk-0",
+    "source_id": "prior_auth_radiology",
+    "doc_type": "policy",
+    "text": "# Prior Authorization Policy - Radiology\n\nLumbar spine MRI (CPT 72148) requires prior authorization for most commercial plans unless explicitly exempted.\n\nRequired documentation may include:\n- recent clinical notes\n- history of conservative therapy\n- indication for imaging\n\nClaims submitted without required prior authorization may be denied for missing authorization."
+  }
+]

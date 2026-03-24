@@ -1,0 +1,24 @@
+[
+  {
+    "claim_id": "C-1023",
+    "member_id": "M-1001",
+    "procedure_code": "72148",
+    "diagnosis_code": "M54.50",
+    "date_of_service": "2026-02-10",
+    "status": "denied",
+    "denial_code": "PA_MISSING",
+    "prior_auth_id": null,
+    "amount": 1850.0
+  },
+  {
+    "claim_id": "C-1024",
+    "member_id": "M-1002",
+    "procedure_code": "97110",
+    "diagnosis_code": "M25.561",
+    "date_of_service": "2026-01-18",
+    "status": "denied",
+    "denial_code": "ELIGIBILITY_INACTIVE",
+    "prior_auth_id": null,
+    "amount": 220.0
+  }
+]

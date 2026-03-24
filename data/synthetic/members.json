@@ -1,0 +1,16 @@
+[
+  {
+    "member_id": "M-1001",
+    "name": "Alex Carter",
+    "plan_id": "PLAN-GOLD-001",
+    "status": "active",
+    "deductible_remaining": 450.0
+  },
+  {
+    "member_id": "M-1002",
+    "name": "Jamie Patel",
+    "plan_id": "PLAN-SILVER-002",
+    "status": "inactive",
+    "deductible_remaining": 1200.0
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "procedure_code": "72148",
+    "category": "radiology",
+    "prior_auth_required": true,
+    "required_documents": [
+      "Recent clinical notes",
+      "Conservative therapy history",
+      "Imaging indication details"
+    ]
+  },
+  {
+    "procedure_code": "97110",
+    "category": "physical_therapy",
+    "prior_auth_required": false,
+    "required_documents": []
+  }
+]
